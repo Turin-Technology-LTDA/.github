@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="#">Website</a> · <a href="#">LinkedIn</a> · <a href="mailto:#">Contact</a>
+  <a href="https://turintechnology.com.br/">Website</a> · <a href="https://www.linkedin.com/company/turin-technology-ltda/">LinkedIn</a>
 </p>
 
 ---
